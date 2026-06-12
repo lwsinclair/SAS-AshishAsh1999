@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_milk_corr_pearson",
+  "source_file": "ASHISH_MOHAMED_USMAN_24201306_FINALPROJECT.sas",
+  "source_blob_sha": "0625e3f53c341608efe5818f3a95cca82888a1e6",
+  "source_commit": "8068d444707e4eaf9219927983a90f917cdbcf86",
+  "tier": "mock_data",
+  "notes": "Data Analysis 2 (milk) Task 1: PROC CORR Pearson matrix of YIELD MAX_FLOW TIME PROTEIN on milk1 (parity>1). work.milk provisioned inline in autoexec. Project's secondary WITH-focus table omitted."
+}

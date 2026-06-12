@@ -1,0 +1,22 @@
+                                  Q5. Testing mean yield difference between par groups                                  
+
+               The TTEST Procedure                
+                 Variable:  yield                 
+
+par                N      Mean   Std Dev   Std Err
+----------  --------  --------  --------  --------
+1                 22    9.7455    2.6142    0.5573
+2                 78   12.1526    2.8863    0.3268
+Diff (1-2)             -2.4071                    
+
+Method         Variances        DF   t Value  Pr > |t|
+-------------  ---------  --------  --------  --------
+Pooled         Equal            98     -3.52    0.0006
+Satterthwaite  Unequal        36.7     -3.73    0.0007
+
+   Equality of Variances    
+
+Method     F Value    Pr > F
+--------  --------  --------
+Folded F      1.22    0.6256
+

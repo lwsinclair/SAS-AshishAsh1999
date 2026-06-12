@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-06-12T12:33:43.769988+00:00",
+  "_captured_run_id": "r_019ebbd28f9f78a2bc04966074f0ea78",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "The UNIVARIATE Procedure",
+    "Basic Statistical Measures"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

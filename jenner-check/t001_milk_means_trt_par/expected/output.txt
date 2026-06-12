@@ -1,0 +1,57 @@
+                                            Q1. Previewing the milk dataset                                             
+
+
+  Obs  PARITY  DIM  TRT  YIELD
+-----  ------  ---  ---  -----
+    1       1   94  WC     8.9
+    2       1  157  SUB    8.3
+    3       7  132  SUB   12.3
+    4       1  153  SUB    8.8
+    5       3  124  WC    11.7
+
+... 95 more observations (showing 5 of 100)
+
+                                            Q1. Previewing the milk dataset                                             
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: work.milk
+Observations:  140
+Variables:     10
+
+Variables (in creation order):
+
+  #  Variable  Type    Len  Format  Label
+---  --------  ----  -----  ------  --------
+  1  TRT       Char      3          TRT
+  2  parity     Num      8          parity
+  3  DIM        Num      8          DIM
+  4  yield      Num      8          yield
+  5  protein    Num      8          protein
+  6  CASEIN     Num      8          CASEIN
+  7  SCC        Num      8          SCC
+  8  TS         Num      8          TS
+  9  MAX_FLOW   Num      8          MAX_FLOW
+ 10  TIME       Num      8          TIME
+
+-------------------------------------------------------------------------------
+
+                            Q4. Creating par variable and summarising protein by TRT and par                            
+
+                                                  The MEANS Procedure
+
+                                              Analysis Variable : protein
+
+                                        N
+        TRT       par                 Obs           Mean        Std Dev        Minimum        Maximum
+        ---------------------------------------------------------------------------------------------
+        PRG       1                     7           3.39           0.21           3.08           3.67
+        PRG       2                    20           3.29           0.32           2.46           3.80
+        SUB       1                     8           3.31           0.24           2.89           3.70
+        SUB       2                    27           3.35           0.24           2.86           3.76
+        WC        1                     7           3.49           0.39           2.80           3.98
+        WC        2                    31           3.42           0.28           2.84           4.02
+        ---------------------------------------------------------------------------------------------
+

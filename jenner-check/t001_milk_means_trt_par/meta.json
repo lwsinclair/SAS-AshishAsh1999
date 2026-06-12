@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_milk_means_trt_par",
+  "source_file": "ASHISH_MOHAMED_USMAN_24201306_FINALPROJECT.sas",
+  "source_blob_sha": "0625e3f53c341608efe5818f3a95cca82888a1e6",
+  "source_commit": "8068d444707e4eaf9219927983a90f917cdbcf86",
+  "tier": "mock_data",
+  "notes": "Data Analysis 2 (milk) Q1+Q4: PROC PRINT, PROC CONTENTS, PROC MEANS of protein by TRT*par. External SASOD datafile not in repo, so work.milk is provisioned inline in autoexec from a 140-row mock matching the project's column/value shape; obs capped at 100."
+}
